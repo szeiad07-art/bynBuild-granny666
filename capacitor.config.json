@@ -1,0 +1,6 @@
+{
+  "appId": "com.asylum.day1",
+  "appName": "THE ABANDONED ASYLUM",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
